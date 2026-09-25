@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats-vijaypur.vercel.app?user=gerardcl&theme=tokyonight" alt="GitHub Streak" /></a>
+  <a href="https://streak-stats.demolab.com"><img src="https://streak-stats.demolab.com/?user=gerardcl&theme=tokyonight" alt="GitHub Streak" /></a>
 </p>
 
 ---
